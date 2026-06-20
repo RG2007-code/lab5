@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="920042fea0e44efc8f0bb4911d029d52" Name="Diagram1">
+        <EntityTypeShape EntityType="Test_228Model.Group" Width="1.5" PointX="3" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Test_228Model.Login_Password_Stud" Width="1.5" PointX="3" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="Test_228Model.Speciality" Width="1.5" PointX="0.75" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="Test_228Model.Students" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="Test_228Model.FK__Group__ID_Specia__1273C1CD" ManuallyRouted="false" />
+        <AssociationConnector Association="Test_228Model.FK__Students__ID_Gro__1920BF5C" ManuallyRouted="false" />
+        <AssociationConnector Association="Test_228Model.FK__Students__ID_Log__182C9B23" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
